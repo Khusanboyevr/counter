@@ -5,7 +5,7 @@ function App() {
     <div className="app">
       <Counter />
     </div>
-  );
+   );
 }
 
 export default App;
